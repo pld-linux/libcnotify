@@ -3,13 +3,13 @@
 Summary:	Library to support cross-platform C notification functions
 Summary(pl.UTF-8):	Biblioteka wspierająca wieloplatformowe funkcje powiadomień w C
 Name:		libcnotify
-Version:	20260520
+Version:	20260602
 Release:	1
 License:	LGPL v3+
 Group:		Libraries
 #Source0Download: https://github.com/libyal/libcnotify/releases
 Source0:	https://github.com/libyal/libcnotify/releases/download/%{version}/%{name}-beta-%{version}.tar.gz
-# Source0-md5:	a2d64daf844ab1c3fb2210d20a659b39
+# Source0-md5:	f08bf2000f8e1e302af43eae8259168e
 URL:		https://github.com/libyal/libcnotify/
 BuildRequires:	autoconf >= 2.71
 BuildRequires:	automake >= 1.6
